@@ -1,0 +1,114 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* =========================
+   MAIN APP BACKGROUND
+========================= */
+.stApp {
+    color: #e5e7eb;
+}
+
+/* =========================
+   SCROLLBAR (optional nice touch)
+========================= */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0b1220;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 10px;
+}
+
+/* =========================
+   HEADINGS
+========================= */
+h1, h2, h3 {
+    color: #f9fafb;
+    font-weight: 600;
+}
+
+/* =========================
+   GLASS CARD EFFECT
+========================= */
+.block-container {
+    padding-top: 2rem;
+}
+
+/* Streamlit metric cards */
+[data-testid="metric-container"] {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 16px;
+    border-radius: 16px;
+    backdrop-filter: blur(10px);
+}
+
+/* =========================
+   INPUT FIELDS
+========================= */
+input, select, textarea {
+    background: #0f172a !important;
+    color: #e5e7eb !important;
+    border: 1px solid #334155 !important;
+    border-radius: 10px !important;
+}
+
+/* Focus effect */
+input:focus, select:focus {
+    border-color: #60a5fa !important;
+    outline: none !important;
+}
+
+/* =========================
+   BUTTON STYLE
+========================= */
+.stButton > button {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: 0.2s ease-in-out;
+}
+
+.stButton > button:hover {
+    transform: scale(1.03);
+    background: linear-gradient(135deg, #3b82f6, #1e40af);
+}
+
+/* =========================
+   SIDEBAR (if used later)
+========================= */
+section[data-testid="stSidebar"] {
+    background: #0b1220;
+    border-right: 1px solid #1f2937;
+}
+
+/* =========================
+   INFO BOX FIX
+========================= */
+.stAlert {
+    background-color: rgba(59, 130, 246, 0.1);
+    border: 1px solid rgba(59, 130, 246, 0.3);
+    color: #e5e7eb;
+}
+
+/* =========================
+   REMOVE ANY RED OVERRIDES
+========================= */
+body {
+    background: transparent !important;
+}
